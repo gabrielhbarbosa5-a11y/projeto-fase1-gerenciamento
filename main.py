@@ -1,22 +1,19 @@
-import funcoes
+from funcoes import *
 
-pessoas = funcoes.carregar_dados()
+lista_pessoas = carregar_dados()
 
 while True:
-    opcao = funcoes.menu(['Cadastrar pessoa', 'Listar pessoas', 'Salvar dados', 'Sair'])
-    if opcao == 1:
+    opcao = menu(['Cadastrar pessoa', 'Listar pessoas', 'Sair'])
 
-        funcoes.titulo('Cadastrar nova pessoa')
-        funcoes.cadastrar_pessoa(pessoas)
+    if opcao == 1:
+        titulo('Cadastrar nova pessoa')
+        cadastrar_pessoa(lista_pessoas)
 
     elif opcao == 2:
-
-        funcoes.listar_pessoas(pessoas)
+        listar_pessoas(lista_pessoas)
 
     elif opcao == 3:
-        funcoes.salvar_dados(pessoas)
-
-    elif opcao == 4:
-        funcoes.salvar_dados(pessoas)
         print('Saindo do sistema.')
         break
+
+salvar_dados(lista_pessoas)

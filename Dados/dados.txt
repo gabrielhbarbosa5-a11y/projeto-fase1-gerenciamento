@@ -1,2 +1,4 @@
 Gabriel;26
 Lorena;10
+Gabriel;25
+Tatyanne Oliveira;52
