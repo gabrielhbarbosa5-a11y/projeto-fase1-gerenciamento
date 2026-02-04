@@ -20,4 +20,3 @@ while True:
         funcoes.salvar_dados(pessoas)
         print('Saindo do sistema.')
         break
-

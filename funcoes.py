@@ -79,7 +79,7 @@ def salvar_dados(lista):
     Formato de cada linha:
     nome;idade
     """
-    with open('dados.txt', 'w') as arquivo:
+    with open('Dados/dados.txt', 'w') as arquivo:
         for pessoa in lista:
             arquivo.write(f'{pessoa["nome"]};{pessoa["idade"]}\n')
 
@@ -92,7 +92,7 @@ def carregar_dados():
     lista = []
 
     try:
-        with open('dados.txt' , 'r') as arquivo:
+        with open('Dados/dados.txt', 'r') as arquivo:
             for l in arquivo:
                 lin = l.strip()
                 dados = lin.split(';')
